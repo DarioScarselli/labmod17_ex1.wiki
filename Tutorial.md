@@ -6,7 +6,7 @@
 
 ### Immagini di riferimento
 
-Ho posizionato in 3ds max due immagini, ortogonali fra loro, di vista frontale e laterale del mestolo in posizione eretta.
+Ho posizionato in 3ds max due immagini, ortogonali fra loro, di vista frontale e laterale del mestolo, con il manico perpendicolare al pavimento.
 
 ### Cilindro/manico 
 
